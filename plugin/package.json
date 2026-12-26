@@ -1,0 +1,45 @@
+{
+  "name": "local-safety-alert",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "安全警报", "en": "Safety Alert" },
+    "icon": "alarm",
+    "minApp": "2.3.0",
+    "capabilities": ["hooks"],
+    "contributes": {
+      "composer.actions": [
+        { "id": "open-setup", "label": { "zh": "安全警报", "en": "Safety" }, "icon": "alarm" }
+      ],
+      "panels": [
+        {
+          "id": "safety",
+          "title": { "zh": "安全警报", "en": "Safety Alert" },
+          "icon": "alarm",
+          "placement": ["session.tab", "features", "chat.panel", "plugin"],
+          "presentation": "sheet"
+        }
+      ],
+      "composer.docks": [
+        {
+          "id": "safety-dock",
+          "title": { "zh": "安全警报", "en": "Safety Alert" },
+          "icon": "alarm",
+          "collapsible": true,
+          "defaultCollapsed": false
+        }
+      ]
+    }
+  }
+}

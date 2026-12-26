@@ -1,0 +1,24 @@
+# Build outputs
+build/
+out/
+*.apk
+*.aab
+
+# Signing keys / secrets — NEVER commit these
+*.keystore
+*.jks
+*.p12
+keystore/
+local.properties
+
+# Logs and local data
+*.log
+safety.log
+
+# Node / IDE / OS
+node_modules/
+.gradle/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
